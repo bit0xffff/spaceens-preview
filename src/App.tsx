@@ -459,7 +459,7 @@ export default function App({ spaceEns = false }: { spaceEns?: boolean }) {
     <header className="rns-header">
       <div className="rns-wrap rns-navrow">
         <a href="#/" className="rns-logo" aria-label={brandName + ' 홈'}>
-          {spaceEns ? <span className="spaceens-wordmark">SpaceENS</span> : <img src={images.logoLight} alt="Radar & Space Co., Ltd." />}
+          {spaceEns ? <img className="spaceens-logo" src={officialMedia + 'spaceens-logo.png'} alt="SpaceENS" width={245} height={118} /> : <img src={images.logoLight} alt="Radar & Space Co., Ltd." />}
         </a>
         <nav aria-label="주 메뉴">
           {menu.map(item => {
